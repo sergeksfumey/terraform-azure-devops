@@ -203,7 +203,7 @@ Azure Policy enforcement:
 ---
 
 ## Repository Structure
-
+```
 terraform-azure-devops/
 ├── environments/
 │   ├── dev/
@@ -244,7 +244,7 @@ terraform-azure-devops/
     ├── architecture.md
     ├── pipeline-guide.md
     └── false-positive-management.md
-
+```
 ---
 
 ## Future Evolution
